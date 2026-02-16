@@ -157,3 +157,28 @@ if ( ! function_exists( 'twentytwentyfive_format_binding' ) ) :
 		}
 	}
 endif;
+
+// enable ACF shortcode
+add_shortcode('acf', function($atts) {
+	if ( ! function_exists('get_field') ) return '';
+	$atts = shortcode_atts([
+		'field' => '',
+		'format' => 'value', // value|url
+	], $atts);
+
+	if ( ! $atts['field'] ) return '';
+
+	$value = get_field($atts['field']);
+
+	// For image field get the array/ID
+	if ( is_array($value) && isset($value['url']) ) return esc_url($value['url']);
+	if ( is_numeric($value) ) {
+		$url = wp_get_attachment_url((int)$value);
+		return $url ? esc_url($url) : '';
+	}
+
+	return is_string($value) ? esc_html($value) : '';
+});
+
+
+

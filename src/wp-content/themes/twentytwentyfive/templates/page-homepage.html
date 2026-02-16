@@ -1,0 +1,40 @@
+<!-- wp:template-part {"slug":"header"} /-->
+
+<!-- wp:group {"tagName":"main","layout":{"type":"constrained"}} -->
+<main class="wp-block-group">
+	<!-- wp:group {"align":"full","layout":{"type":"constrained"}} -->
+	<div class="raw" style="min-width: 950px !important;margin-left:0!important;margin-right: 0!important">
+		<!-- твои блоки -->
+		<div class="BannerContainer">
+			<div class="title">
+				<!-- wp:html -->
+				[acf field="title_of_banner"]
+				<span>
+					[acf field="span_inner_text"]
+				</span>
+				<!-- /wp:html -->
+			</div>
+			<div class="elipse">
+				<!-- wp:html -->
+				<img src="[acf field='baner_elipse' format='url']" alt="">
+
+				<span class="inner-elipse">
+					<img src="[acf field='baner_elipse_second' format='url']" alt="">
+				</span>
+				<!-- /wp:html -->
+			</div>
+
+			<div class="BannerImage">
+				<!-- wp:html -->
+				<img src="[acf field='image_baner' format='url']" alt="">
+				<!-- /wp:html -->
+			</div>
+
+		</div>
+
+	</div>
+	<!-- /wp:group -->
+</main>
+<!-- /wp:group -->
+
+<!-- wp:template-part {"slug":"footer"} /-->

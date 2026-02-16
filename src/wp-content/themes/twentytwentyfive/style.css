@@ -74,3 +74,72 @@ h1, h2, h3, h4, h5, h6, blockquote, caption, figcaption, p {
 :where(pre) {
 	overflow-x: auto;
 }
+
+
+@font-face {
+	font-family: "CostalineThin";
+	src: url("assets/fonts/Costaline/CostalineThin/CostalineThin.eot");
+	src: url("assets/fonts/Costaline/CostalineThin/CostalineThin.eot?#iefix")format("embedded-opentype"),
+	url("assets/fonts/Costaline/CostalineThin/CostalineThin.woff2") format("woff2"),
+	url("assets/fonts/Costaline/CostalineThin/CostalineThin.ttf") format("truetype");
+	font-style: normal;
+	font-weight: normal;
+}
+
+@font-face {
+	font-family: "CostalineThinItalic";
+	src: url("assets/fonts/Costaline/CostalineThinItalic/CostalineThinItalic.eot");
+	src: url("assets/fonts/Costaline/CostalineThinItalic/CostalineThinItalic.eot?#iefix")format("embedded-opentype"),
+	url("assets/fonts/Costaline/CostalineThinItalic/CostalineThinItalic.woff2") format("woff2"),
+	url("assets/fonts/Costaline/CostalineThinItalic/CostalineThinItalic.ttf") format("truetype");
+	font-style: normal;
+	font-weight: normal;
+}
+
+
+.BannerContainer {
+	display: grid;
+	grid-template-rows: auto;
+	width: 100%;
+	max-width: 1440px;
+	margin: auto;
+}
+
+.BannerContainer .title {
+	display: flex;
+	flex-direction: column;
+	width: 100%;
+	max-width: 950px;
+	font-size: 80px;
+	color: #3E43D2;
+	font-family: the-seasons, sans-serif;
+	font-family: "CostalineThin";
+	font-weight: 400;
+	margin-top: 35px;
+	margin-bottom: 51px;
+
+}
+
+.BannerContainer .title span {
+	margin-left: 0!important;
+	margin-right: 0!important;
+	width: 100%;
+	max-width: 950px;
+}
+
+.elipse {
+	position: absolute;
+	right: 0;
+	z-index: -1;
+}
+
+.inner-elipse
+{
+	position: relative;
+	left: -100px;
+}
+
+.BannerImage img {
+	/*width: 100%;*/
+	/*max-width: 1342px;*/
+}
